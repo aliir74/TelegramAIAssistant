@@ -1,0 +1,6 @@
+.env
+*.session
+__pycache__/
+*.db
+.venv/
+.claude/*
